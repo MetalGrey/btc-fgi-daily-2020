@@ -1,4 +1,5 @@
 timestamp,open,close,high,low,Fear & Greed Index,Fear & Greed Classification
+2026-12-20 20:00:00,46352.0,46855.0,46907.0,46328.0,13.0,Extreme Fear
 2026-12-20 16:00:00,46486.0,46357.0,47280.0,46059.0,13.0,Extreme Fear
 2026-12-20 12:00:00,46525.0,46482.0,46623.0,46259.0,13.0,Extreme Fear
 2026-12-20 08:00:00,46460.0,46533.0,46655.0,46276.0,13.0,Extreme Fear
